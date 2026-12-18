@@ -17,6 +17,26 @@
 @media(max-width:1180px){.wrap{padding-inline:32px}.nav{gap:20px}.links{gap:13px;font-size:13px}.tools{gap:10px}.hero-grid{gap:30px}.photo-slot{min-height:450px}}
 @media(max-width:960px){.nav{flex-wrap:wrap;padding-block:18px;gap:14px}.links{order:3;flex:0 0 100%;justify-content:flex-start;overflow-x:auto;padding-block:8px 2px;gap:24px;scrollbar-width:thin}.tools{margin-left:auto}.hero h1{font-size:clamp(42px,6.6vw,65px)}.hero-grid{grid-template-columns:1fr 1fr}.photo-slot{min-height:410px}.facts{gap:0}.fact{flex-direction:column;gap:8px;padding:6px 20px}.categories{grid-template-columns:repeat(3,1fr)}.category{border-bottom:1px solid var(--line);min-height:105px}.category:nth-child(3n){border-right:0}.category:nth-child(n+4){border-bottom:0}.section{padding-block:56px}}
 @media(max-width:680px){.wrap{padding-inline:22px}.nav{min-height:0}.wordmark{font-size:34px}.login{padding:8px 12px}.hero{padding-block:26px 30px}.hero-grid,.section-head,.eco-grid,.development{grid-template-columns:1fr;gap:24px}.hero-copy{padding:5px 0}.hero h1{font-size:clamp(32px,8.9vw,54px);margin-bottom:20px}.eyebrow{margin-bottom:16px}.intro{font-size:17px;margin-bottom:24px}.photo-slot{min-height:340px}.btn{padding-inline:19px}.facts{padding-block:20px;grid-template-columns:1fr 1fr 1fr}.fact{padding:2px 10px}.fact b{font-size:27px}.fact p{font-size:12px}.section{padding-block:42px}.section-head{margin-bottom:24px;gap:7px}.section-head p{justify-self:start}.section h2{margin-bottom:12px}.categories{grid-template-columns:repeat(2,1fr)}.category{min-height:95px;padding:16px}.category:nth-child(3n){border-right:1px solid var(--line)}.category:nth-child(2n){border-right:0}.category:nth-child(n+4){border-bottom:1px solid var(--line)}.category:nth-child(n+5){border-bottom:0}.eco-card{min-height:230px;padding:26px}.footer-main{align-items:flex-start;flex-direction:column;gap:10px}.stage{font-size:16px}}
+
+/* Homepage iteration 01: product imagery and technology capabilities */
+.category{flex-direction:column;align-items:stretch;justify-content:flex-start;gap:16px;min-width:0;padding:16px 16px 20px}
+.category-image,.feature-image{display:grid;place-items:center;overflow:hidden;border:1px solid rgba(85,68,54,.16);border-radius:4px;background:linear-gradient(145deg,#eee7da,#e4d7c3);color:#776653}
+.category-image{aspect-ratio:4/5;width:100%}
+.category-image .picture-icon,.feature-image .picture-icon{opacity:.55;margin:0}
+.category span{display:block;min-height:2.5em}
+.tech-section{padding-top:0}
+.tech-head{margin-bottom:28px}
+.tech-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tech-card{border:1px solid var(--line);border-radius:5px;overflow:hidden;background:var(--cream)}
+.feature-image{margin:16px 16px 0;aspect-ratio:16/8;position:relative;background:linear-gradient(135deg,#ebe2d4,#ddd0bc)}
+.feature-image .placeholder{padding:16px}
+.feature-image .picture-icon{margin:0 auto 12px}
+.feature-image small{font-size:13px}
+.tech-content{padding:28px 30px 32px}
+.tech-content h3{margin:0 0 12px;font-size:clamp(25px,2.4vw,36px);line-height:1.13;letter-spacing:-.04em;font-weight:600}
+.tech-content p{margin:0;color:var(--muted);font-size:17px;line-height:1.6}
+.tech-status{margin:20px 0 0;color:var(--muted);font-size:14px}
+@media(max-width:680px){.category{padding:12px;gap:12px}.category span{font-size:16px;min-height:2.5em}.category-image{aspect-ratio:4/3}.tech-grid{grid-template-columns:1fr;gap:16px}.tech-content{padding:22px}.tech-content p{font-size:16px}.feature-image{margin:12px 12px 0;aspect-ratio:16/9}.tech-head{margin-bottom:20px}}
 </style>
 </head>
 <body>
@@ -58,8 +78,27 @@
 <section class="section wrap" id="product">
 <div class="section-head"><div><h2>Одна точка.<br>Разнообразное меню.</h2></div><p>Аппарат готовит напитки и жидкую еду непосредственно в момент заказа.</p></div>
 <div class="categories">
-<div class="category"><span>Горячий<br>кофе</span></div><div class="category"><span>Холодные<br>напитки</span></div><div class="category"><span>Молочные<br>коктейли</span></div><div class="category"><span>Крем-супы</span></div><div class="category"><span>Каши</span></div><div class="category"><span>Завтраки</span></div>
+<div class="category"><div class="category-image" role="img" aria-label="Место для фото: Горячий кофе"><div class="picture-icon" aria-hidden="true"></div></div><span>Горячий<br>кофе</span></div>
+<div class="category"><div class="category-image" role="img" aria-label="Место для фото: Холодные напитки"><div class="picture-icon" aria-hidden="true"></div></div><span>Холодные<br>напитки</span></div>
+<div class="category"><div class="category-image" role="img" aria-label="Место для фото: Молочные коктейли"><div class="picture-icon" aria-hidden="true"></div></div><span>Молочные<br>коктейли</span></div>
+<div class="category"><div class="category-image" role="img" aria-label="Место для фото: Крем-супы"><div class="picture-icon" aria-hidden="true"></div></div><span>Крем-супы</span></div>
+<div class="category"><div class="category-image" role="img" aria-label="Место для фото: Каши"><div class="picture-icon" aria-hidden="true"></div></div><span>Каши</span></div>
+<div class="category"><div class="category-image" role="img" aria-label="Место для фото: Завтраки"><div class="picture-icon" aria-hidden="true"></div></div><span>Завтраки</span></div>
 </div>
+</section>
+<section class="section wrap tech-section" id="technologies">
+<div class="section-head tech-head"><div><h2>Технологии GUSTO</h2></div><p>Аппарат задуман не только для приготовления еды и напитков, но и для активного привлечения покупателей.</p></div>
+<div class="tech-grid">
+<article class="tech-card">
+<div class="feature-image" role="img" aria-label="Место для изображения цифрового ассистента"><div class="placeholder"><div class="picture-icon" aria-hidden="true"></div><small>Изображение цифрового ассистента</small></div></div>
+<div class="tech-content"><h3>Цифровой ассистент</h3><p>На большом экране аппарата цифровой ассистент будет взаимодействовать с прохожими, знакомить с ассортиментом и делать персональные предложения.</p></div>
+</article>
+<article class="tech-card">
+<div class="feature-image" role="img" aria-label="Место для иллюстрации автоматической лидогенерации"><div class="placeholder"><div class="picture-icon" aria-hidden="true"></div><small>Иллюстрация привлечения покупателей</small></div></div>
+<div class="tech-content"><h3>Автоматическая лидогенерация</h3><p>Встроенная система продвижения предназначена для активного привлечения прохожих. Компьютерное зрение поможет измерять трафик и конверсию в покупки, а аналитика — оптимизировать размещение аппаратов.</p></div>
+</article>
+</div>
+<p class="tech-status">Планируемые функции — эффективность предстоит проверить в пилоте.</p>
 </section>
 <section class="ecosystem section" id="business">
 <div class="wrap">
