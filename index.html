@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GUSTO — новый формат автоматизированного питания</title>
+<meta name="description" content="Визуальный прототип сайта GUSTO.">
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{--ink:#27251f;--muted:#655f55;--cream:#f7f4ec;--white:#fffefa;--line:#ded8cb;--deep:#554436;--accent:#a34d30;--warm:#eae0d0;--max:1360px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;color:var(--ink);background:var(--white);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}button,a{font:inherit}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.wrap{max-width:var(--max);padding-inline:48px;margin:auto}.header{background:var(--white);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;gap:30px;min-height:84px}.wordmark{font-size:38px;line-height:1;font-weight:900;letter-spacing:-3px;white-space:nowrap;display:inline-flex;align-items:baseline;color:#35291d}.wordmark i{width:7px;height:7px;border-radius:50%;background:var(--accent);margin-left:3px}.links{display:flex;align-items:center;justify-content:center;flex:1;gap:22px;white-space:nowrap;font-size:14px;font-weight:600}.links a:hover{color:var(--accent)}.tools{display:flex;align-items:center;gap:19px;white-space:nowrap}.lang{font-size:14px;color:var(--muted);font-weight:bold}.login{border:1px solid var(--deep);border-radius:4px;padding:10px 15px;background:transparent;color:var(--deep);font-size:14px;font-weight:600;cursor:default}
+.hero{background:var(--cream);padding-block:52px 60px}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:stretch}.hero-copy{min-width:0;display:flex;flex-direction:column;justify-content:center;padding:32px 0 34px}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);margin:0 0 24px}.hero h1{hyphens:auto;overflow-wrap:break-word;font-size:clamp(44px,5.25vw,77px);line-height:1.03;letter-spacing:-.06em;font-weight:600;margin:0 0 26px;max-width:740px}.intro{font-size:19px;color:var(--muted);max-width:550px;line-height:1.6;margin:0 0 30px}.button-row{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 28px;border:1px solid transparent;border-radius:4px;font-size:15px;font-weight:700;transition:background .2s,color .2s;white-space:nowrap}.btn.primary{background:var(--deep);color:#fff}.btn.primary:hover{background:#3d3026}.btn.secondary{border-color:var(--deep);color:var(--deep);background:transparent}.btn.secondary:hover{background:#e8e0d2}.status{font-size:14px;color:var(--muted);margin:22px 0 0;display:flex;align-items:center;gap:9px}.status::before{content:"";width:7px;height:7px;background:#a34d30;border-radius:50%;flex:none}
+.photo-slot{min-height:500px;position:relative;overflow:hidden;background:linear-gradient(146deg,#eadfce 0%,#e0d1bc 60%,#d1b99d 100%);border-radius:6px;isolation:isolate;display:grid;place-items:center}.photo-slot::before{content:"";position:absolute;inset:9% 12%;border:1px solid rgba(95,73,49,.19);border-radius:48% 48% 7px 7px;z-index:-1;background:linear-gradient(160deg,rgba(255,255,255,.34),transparent 80%)}.photo-slot::after{content:"";position:absolute;bottom:0;left:0;right:0;height:19%;background:linear-gradient(0deg,rgba(95,73,49,.1),transparent);z-index:-1}.placeholder{color:#65533e;text-align:center;padding:25px;max-width:310px}.picture-icon{width:52px;height:40px;border:1.5px solid #78654f;border-radius:5px;position:relative;margin:0 auto 20px;overflow:hidden}.picture-icon::before{content:"";position:absolute;right:9px;top:7px;width:8px;height:8px;border:1.5px solid #78654f;border-radius:50%}.picture-icon::after{content:"";position:absolute;left:10px;bottom:-18px;width:35px;height:35px;transform:rotate(45deg);border:1.5px solid #78654f}.placeholder strong{font-size:17px;font-weight:600;display:block}.placeholder small{font-size:14px;display:block;opacity:.85;margin-top:5px}
+.fact-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white)}.facts{display:grid;grid-template-columns:repeat(3,1fr);padding-block:30px}.fact{display:flex;align-items:baseline;gap:16px;padding:6px 30px;border-left:1px solid var(--line)}.fact:first-child{border:0;padding-left:0}.fact b{font-size:36px;font-weight:600;letter-spacing:-.06em;line-height:1;white-space:nowrap}.fact p{font-size:15px;color:var(--muted);margin:0;line-height:1.35}
+.section{padding-block:76px}.section h2{font-size:clamp(32px,3.8vw,52px);font-weight:600;letter-spacing:-.055em;line-height:1.12;margin:0 0 20px}.section-head{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:end;margin-bottom:32px}.section-head p{margin:0 0 5px;color:var(--muted);font-size:17px;max-width:460px;justify-self:end}.categories{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--line);border-radius:5px;overflow:hidden}.category{padding:25px 20px 24px;min-height:130px;border-right:1px solid var(--line);background:var(--cream);display:flex;align-items:flex-end}.category:nth-child(even){background:var(--white)}.category:last-child{border-right:none}.category span{font-size:19px;font-weight:600;line-height:1.25;letter-spacing:-.025em}
+.ecosystem{background:#eee8dc}.eco-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.eco-card{background:var(--white);padding:36px;min-height:260px;display:flex;flex-direction:column;align-items:flex-start;border-radius:5px;border:1px solid rgba(85,68,54,.1)}.eco-card h3{margin:0 0 16px;font-size:30px;line-height:1.15;letter-spacing:-.04em;font-weight:600}.eco-card p{color:var(--muted);margin:0 0 24px;font-size:17px;line-height:1.6;max-width:510px}.eco-card .btn{margin-top:auto}.development{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.stage-list{border-top:1px solid var(--line)}.stage{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;padding:19px 0;border-bottom:1px solid var(--line);font-size:18px;font-weight:600}.stage span{font-size:14px;color:var(--muted);font-weight:400}.development p{color:var(--muted);font-size:17px;max-width:480px;margin:0}.footer{border-top:1px solid var(--line);background:var(--cream);padding:25px 0}.footer-main{display:flex;justify-content:space-between;align-items:center;gap:24px}.footer .wordmark{font-size:30px}.footer small{font-size:14px;color:var(--muted)}
+@media(max-width:1180px){.wrap{padding-inline:32px}.nav{gap:20px}.links{gap:13px;font-size:13px}.tools{gap:10px}.hero-grid{gap:30px}.photo-slot{min-height:450px}}
+@media(max-width:960px){.nav{flex-wrap:wrap;padding-block:18px;gap:14px}.links{order:3;flex:0 0 100%;justify-content:flex-start;overflow-x:auto;padding-block:8px 2px;gap:24px;scrollbar-width:thin}.tools{margin-left:auto}.hero h1{font-size:clamp(42px,6.6vw,65px)}.hero-grid{grid-template-columns:1fr 1fr}.photo-slot{min-height:410px}.facts{gap:0}.fact{flex-direction:column;gap:8px;padding:6px 20px}.categories{grid-template-columns:repeat(3,1fr)}.category{border-bottom:1px solid var(--line);min-height:105px}.category:nth-child(3n){border-right:0}.category:nth-child(n+4){border-bottom:0}.section{padding-block:56px}}
+@media(max-width:680px){.wrap{padding-inline:22px}.nav{min-height:0}.wordmark{font-size:34px}.login{padding:8px 12px}.hero{padding-block:26px 30px}.hero-grid,.section-head,.eco-grid,.development{grid-template-columns:1fr;gap:24px}.hero-copy{padding:5px 0}.hero h1{font-size:clamp(32px,8.9vw,54px);margin-bottom:20px}.eyebrow{margin-bottom:16px}.intro{font-size:17px;margin-bottom:24px}.photo-slot{min-height:340px}.btn{padding-inline:19px}.facts{padding-block:20px;grid-template-columns:1fr 1fr 1fr}.fact{padding:2px 10px}.fact b{font-size:27px}.fact p{font-size:12px}.section{padding-block:42px}.section-head{margin-bottom:24px;gap:7px}.section-head p{justify-self:start}.section h2{margin-bottom:12px}.categories{grid-template-columns:repeat(2,1fr)}.category{min-height:95px;padding:16px}.category:nth-child(3n){border-right:1px solid var(--line)}.category:nth-child(2n){border-right:0}.category:nth-child(n+4){border-bottom:1px solid var(--line)}.category:nth-child(n+5){border-bottom:0}.eco-card{min-height:230px;padding:26px}.footer-main{align-items:flex-start;flex-direction:column;gap:10px}.stage{font-size:16px}}
+</style>
+</head>
+<body>
+<header class="header">
+<div class="wrap nav">
+<a class="wordmark" href="#home" aria-label="GUSTO — главная">GUSTO<i></i></a>
+<nav class="links" aria-label="Основное меню">
+<a href="#product">Продукт</a>
+<a href="#business">Бизнес-модель</a>
+<a href="#investors">Инвесторам</a>
+<a href="#franchise">Франшиза</a>
+<a href="#about">О компании</a>
+<span>Новости</span>
+<span>Контакты</span>
+</nav>
+<div class="tools"><span class="lang">RU</span><button class="login" type="button" aria-disabled="true" title="Личный кабинет будет разработан позже">Личный кабинет</button></div>
+</div>
+</header>
+<main id="home">
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="eyebrow">Технологии · Франчайзинг · Инвестиции</p>
+<h1>Новый формат автомати&shy;зированного питания.</h1>
+<p class="intro">GUSTO — международная технологическая франчайзинговая экосистема. Компактные точки питания, собственные технологии и цифровые сервисы для развития сети.</p>
+<div class="button-row"><a class="btn primary" href="#investors">Инвесторам</a><a class="btn secondary" href="#franchise">Франшиза GUSTO</a></div>
+<p class="status">Проект на этапе подготовки к пилоту</p>
+</div>
+<div class="photo-slot" role="img" aria-label="Зарезервировано место для изображения аппарата GUSTO"><div class="placeholder"><div class="picture-icon" aria-hidden="true"></div><strong>Изображение аппарата GUSTO</strong><small>Место для фото или 3D-рендера</small></div></div>
+</div>
+</section>
+<section class="fact-band" aria-label="Ключевые характеристики">
+<div class="wrap facts">
+<div class="fact"><b>≈ 1 м²</b><p>формат точки питания</p></div>
+<div class="fact"><b>6</b><p>категорий продуктов</p></div>
+<div class="fact"><b>3</b><p>рабочих прототипа</p></div>
+</div>
+</section>
+<section class="section wrap" id="product">
+<div class="section-head"><div><h2>Одна точка.<br>Разнообразное меню.</h2></div><p>Аппарат готовит напитки и жидкую еду непосредственно в момент заказа.</p></div>
+<div class="categories">
+<div class="category"><span>Горячий<br>кофе</span></div><div class="category"><span>Холодные<br>напитки</span></div><div class="category"><span>Молочные<br>коктейли</span></div><div class="category"><span>Крем-супы</span></div><div class="category"><span>Каши</span></div><div class="category"><span>Завтраки</span></div>
+</div>
+</section>
+<section class="ecosystem section" id="business">
+<div class="wrap">
+<div class="section-head"><div><h2>Два направления сотрудничества</h2></div><p>Единая экосистема, два самостоятельных коммерческих предложения.</p></div>
+<div class="eco-grid">
+<article class="eco-card" id="investors"><h3>Инвесторам</h3><p>Познакомьтесь со стратегией развития GUSTO, текущей стадией проекта и планами масштабирования. Условия инвестиционного участия подлежат отдельному согласованию.</p><span class="btn primary" aria-disabled="true">Инвестиционное направление</span></article>
+<article class="eco-card" id="franchise"><h3>Франшиза GUSTO</h3><p>Создавайте собственные точки питания с оборудованием, технологиями, централизованными поставками, маркетингом и поддержкой сети.</p><span class="btn secondary" aria-disabled="true">Узнать о франшизе</span></article>
+</div>
+</div>
+</section>
+<section class="section wrap development" id="about">
+<div><h2>От прототипа к сети</h2><p>Развиваем продукт поэтапно. Первый рынок проекта — Казахстан; дальнейшее масштабирование планируется по результатам пилота.</p></div>
+<div class="stage-list"><div class="stage">Рабочие прототипы <span>Созданы</span></div><div class="stage">Предсерийные аппараты <span>Планируются</span></div><div class="stage">Пилот в Астане <span>В планах</span></div></div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-main"><a class="wordmark" href="#home">GUSTO<i></i></a><small>Визуальный прототип главной страницы. Не является инвестиционной офертой.</small><small>GUSTO.LTD</small></div></footer>
+</body>
+</html>
