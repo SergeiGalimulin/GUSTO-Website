@@ -25,18 +25,17 @@
 .category-image .picture-icon,.feature-image .picture-icon{opacity:.55;margin:0}
 .category span{display:block;min-height:2.5em}
 .tech-section{padding-top:0}
-.tech-head{margin-bottom:28px}
-.tech-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.tech-card{border:1px solid var(--line);border-radius:5px;overflow:hidden;background:var(--cream)}
-.feature-image{margin:16px 16px 0;aspect-ratio:16/8;position:relative;background:linear-gradient(135deg,#ebe2d4,#ddd0bc)}
+.tech-card{display:grid;grid-template-columns:1.04fr .96fr;gap:0;align-items:stretch;border:1px solid var(--line);border-radius:5px;overflow:hidden;background:var(--cream)}
+.feature-image{margin:18px;min-height:320px;position:relative;background:linear-gradient(135deg,#ebe2d4,#ddd0bc)}
 .feature-image .placeholder{padding:16px}
 .feature-image .picture-icon{margin:0 auto 12px}
 .feature-image small{font-size:13px}
-.tech-content{padding:28px 30px 32px}
-.tech-content h3{margin:0 0 12px;font-size:clamp(25px,2.4vw,36px);line-height:1.13;letter-spacing:-.04em;font-weight:600}
-.tech-content p{margin:0;color:var(--muted);font-size:17px;line-height:1.6}
-.tech-status{margin:20px 0 0;color:var(--muted);font-size:14px}
-@media(max-width:680px){.category{padding:12px;gap:12px}.category span{font-size:16px;min-height:2.5em}.category-image{aspect-ratio:4/3}.tech-grid{grid-template-columns:1fr;gap:16px}.tech-content{padding:22px}.tech-content p{font-size:16px}.feature-image{margin:12px 12px 0;aspect-ratio:16/9}.tech-head{margin-bottom:20px}}
+.tech-content{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:40px 42px 40px 24px}
+.tech-content h2{margin:0 0 16px}
+.tech-content h3{margin:0 0 16px;font-size:clamp(22px,2.4vw,32px);line-height:1.2;letter-spacing:-.035em;font-weight:600;color:var(--deep)}
+.tech-content p{margin:0 0 14px;color:var(--muted);font-size:17px;line-height:1.6}
+.tech-content .tech-status{margin:8px 0 0;font-size:14px}
+@media(max-width:680px){.category{padding:12px;gap:12px}.category span{font-size:16px;min-height:2.5em}.category-image{aspect-ratio:4/3}.tech-card{grid-template-columns:1fr}.tech-content{padding:10px 22px 24px}.tech-content p{font-size:16px}.feature-image{margin:12px;min-height:0;aspect-ratio:16/10}}
 </style>
 </head>
 <body>
@@ -86,19 +85,17 @@
 <div class="category"><div class="category-image" role="img" aria-label="Место для фото: Завтраки"><div class="picture-icon" aria-hidden="true"></div></div><span>Завтраки</span></div>
 </div>
 </section>
-<section class="section wrap tech-section" id="technologies">
-<div class="section-head tech-head"><div><h2>Технологии GUSTO</h2></div><p>Аппарат задуман не только для приготовления еды и напитков, но и для активного привлечения покупателей.</p></div>
-<div class="tech-grid">
+<section class="section wrap tech-section" id="technologies" aria-labelledby="assistant-heading">
 <article class="tech-card">
-<div class="feature-image" role="img" aria-label="Место для изображения цифрового ассистента"><div class="placeholder"><div class="picture-icon" aria-hidden="true"></div><small>Изображение цифрового ассистента</small></div></div>
-<div class="tech-content"><h3>Цифровой ассистент</h3><p>На большом экране аппарата цифровой ассистент будет взаимодействовать с прохожими, знакомить с ассортиментом и делать персональные предложения.</p></div>
-</article>
-<article class="tech-card">
-<div class="feature-image" role="img" aria-label="Место для иллюстрации автоматической лидогенерации"><div class="placeholder"><div class="picture-icon" aria-hidden="true"></div><small>Иллюстрация привлечения покупателей</small></div></div>
-<div class="tech-content"><h3>Автоматическая лидогенерация</h3><p>Встроенная система продвижения предназначена для активного привлечения прохожих. Компьютерное зрение поможет измерять трафик и конверсию в покупки, а аналитика — оптимизировать размещение аппаратов.</p></div>
-</article>
+<div class="feature-image" role="img" aria-label="Место для изображения цифрового ассистента GUSTO"><div class="placeholder"><div class="picture-icon" aria-hidden="true"></div><small>Изображение цифрового ассистента GUSTO</small></div></div>
+<div class="tech-content">
+<h2 id="assistant-heading">Цифровой ассистент</h2>
+<h3>Аппарат, который сам привлекает покупателей.</h3>
+<p>Цифровой ассистент на большом экране будет сам обращаться к прохожим, знакомить их с меню и делать персональные предложения. Так GUSTO превратит обычную точку питания в активный инструмент продаж.</p>
+<p>Компьютерное зрение и аналитика помогут оценивать поток людей и конверсию в покупки.</p>
+<p class="tech-status">Планируемая функциональность. Эффективность предстоит проверить в пилоте.</p>
 </div>
-<p class="tech-status">Планируемые функции — эффективность предстоит проверить в пилоте.</p>
+</article>
 </section>
 <section class="ecosystem section" id="business">
 <div class="wrap">
