@@ -36,12 +36,19 @@
 .tech-content p{margin:0 0 14px;color:var(--muted);font-size:17px;line-height:1.6}
 .tech-content .tech-status{margin:8px 0 0;font-size:14px}
 @media(max-width:680px){.category{padding:12px;gap:12px}.category span{font-size:16px;min-height:2.5em}.category-image{aspect-ratio:4/3}.tech-card{grid-template-columns:1fr}.tech-content{padding:10px 22px 24px}.tech-content p{font-size:16px}.feature-image{margin:12px;min-height:0;aspect-ratio:16/10}}
+
+/* Selected 8A wordmark, optimized transparent WebP */
+.wordmark{display:inline-flex;align-items:center;flex:none;line-height:0}
+.wordmark img{display:block;width:146px;height:auto;max-width:100%}
+.footer .wordmark img{width:106px}
+@media(max-width:1180px){.wordmark img{width:128px}}
+@media(max-width:680px){.wordmark img{width:112px}.footer .wordmark img{width:100px}}
 </style>
 </head>
 <body>
 <header class="header">
 <div class="wrap nav">
-<a class="wordmark" href="#home" aria-label="GUSTO — главная">GUSTO<i></i></a>
+<a class="wordmark" href="#home" aria-label="GUSTO — главная"><img src="assets/gusto-logo-8a.webp" alt="GUSTO" width="640" height="270" fetchpriority="high"></a>
 <nav class="links" aria-label="Основное меню">
 <a href="#product">Продукт</a>
 <a href="#business">Бизнес-модель</a>
@@ -111,6 +118,6 @@
 <div class="stage-list"><div class="stage">Рабочие прототипы <span>Созданы</span></div><div class="stage">Предсерийные аппараты <span>Планируются</span></div><div class="stage">Пилот в Астане <span>В планах</span></div></div>
 </section>
 </main>
-<footer class="footer"><div class="wrap footer-main"><a class="wordmark" href="#home">GUSTO<i></i></a><small>Визуальный прототип главной страницы. Не является инвестиционной офертой.</small><small>GUSTO.LTD</small></div></footer>
+<footer class="footer"><div class="wrap footer-main"><a class="wordmark" href="#home" aria-label="GUSTO — главная"><img src="assets/gusto-logo-8a.webp" alt="GUSTO" width="640" height="270" loading="lazy"></a><small>Визуальный прототип главной страницы. Не является инвестиционной офертой.</small><small>GUSTO.LTD</small></div></footer>
 </body>
 </html>
