@@ -24,7 +24,7 @@
 .category-image{aspect-ratio:4/5;width:100%}
 .category-image .picture-icon,.feature-image .picture-icon{opacity:.55;margin:0}
 .category span{display:block;min-height:2.5em}
-.tech-section{padding-top:0}
+.tech-section{padding-top:0}.tech-card+.tech-card{margin-top:18px}
 .tech-card{display:grid;grid-template-columns:1.04fr .96fr;gap:0;align-items:stretch;border:1px solid var(--line);border-radius:5px;overflow:hidden;background:var(--cream)}
 .feature-image{margin:18px;min-height:320px;position:relative;background:linear-gradient(135deg,#ebe2d4,#ddd0bc)}
 .feature-image .placeholder{padding:16px}
@@ -92,7 +92,7 @@
 <div class="category"><div class="category-image" role="img" aria-label="Место для фото: Завтраки"><div class="picture-icon" aria-hidden="true"></div></div><span>Завтраки</span></div>
 </div>
 </section>
-<section class="section wrap tech-section" id="technologies" aria-labelledby="assistant-heading">
+<section class="section wrap tech-section" id="technologies" aria-label="Ключевые технологические особенности">
 <article class="tech-card">
 <div class="feature-image" role="img" aria-label="Место для изображения цифрового ассистента GUSTO"><div class="placeholder"><div class="picture-icon" aria-hidden="true"></div><small>Изображение цифрового ассистента GUSTO</small></div></div>
 <div class="tech-content">
@@ -101,6 +101,14 @@
 <p>Цифровой ассистент на большом экране будет сам обращаться к прохожим, знакомить их с меню и делать персональные предложения. Так GUSTO превратит обычную точку питания в активный инструмент продаж.</p>
 <p>Компьютерное зрение и аналитика помогут оценивать поток людей и конверсию в покупки.</p>
 <p class="tech-status">Планируемая функциональность. Эффективность предстоит проверить в пилоте.</p>
+</div>
+</article>
+<article class="tech-card" aria-labelledby="hydrogen-water-heading">
+<div class="feature-image" role="img" aria-label="Место для изображения водородной воды"><div class="placeholder"><div class="picture-icon" aria-hidden="true"></div><small>Изображение водородной воды</small></div></div>
+<div class="tech-content">
+<h2 id="hydrogen-water-heading">Водородная вода</h2>
+<p>В системе водоподготовки GUSTO предусмотрена возможность обогащения воды молекулярным водородом.</p>
+<p class="tech-status">Планируемая технология. Технические параметры предстоит подтвердить.</p>
 </div>
 </article>
 </section>
