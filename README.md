@@ -2,3 +2,5 @@
 GUSTO — public static prototype for visual review. Homepage: `index.html`; business model: `business-model.html`; roadmap: `roadmap.html`. Shared visual styles and responsive navigation: `assets/site.css` and `assets/site.js`.
 
 [Франшиза v1](franchise.html) — калькулятор сценариев, демонстрация кабинета и локальное сохранение заявки без отправки.
+
+Исправление вёрстки франшизы — первый экран использует собственный класс fr-hero и общий центрированный контейнер сайта. Ограничение 550 px для вводного абзаца главной страницы к нему не применяется.
