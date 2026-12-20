@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Инвесторам — GUSTO</title>
+<meta name="description" content="Как растёт GUSTO. Пилот в Астане, инструменты партнёров и учебный калькулятор дивидендов.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preload" href="assets/fonts/nunito-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=almond03">
+<script src="assets/site.js" defer></script>
+<link rel="stylesheet" href="assets/investors.css?v=almond03"><script defer src="assets/investors.js"></script></head>
+<body>
+<header class="header">
+<div class="wrap nav">
+<a class="wordmark" href="index.html#home" aria-label="GUSTO — главная"><img src="assets/gusto-logo-8a-espresso.svg" alt="GUSTO" width="640" height="270" fetchpriority="high"></a>
+<nav id="main-menu" class="links" aria-label="Основное меню">
+<a href="business-model.html">Бизнес-модель</a>
+<a href="investors.html" aria-current="page">Инвесторам</a>
+<a href="franchise.html">Франшиза</a>
+<a href="index.html#about">О компании</a>
+<a href="roadmap.html">Дорожная карта</a>
+<span>Контакты</span>
+</nav>
+<div class="tools"><span class="lang">RU</span><a class="login" href="#account">Демо кабинета</a></div>
+<button class="menu-toggle" type="button" aria-controls="main-menu" aria-expanded="false" aria-label="Открыть меню"><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></button>
+</div>
+</header>
+<main class="iv">
+<section class="iv-area iv-warm"><div class="wrap iv-grid"><div><small>GUSTO · Инвесторам</small>
+<h1>Один аппарат продаёт напитки. Сеть создаёт спрос на поставки.</h1>
+<p>Мы готовим пилот автоматических кофеен в Астане. Каждой точке нужны кофе, какао и расходные материалы. Чем чаще гости возвращаются, тем чаще точка пополняет запасы.</p>
+<div class="button-row"><a href="#model" class="btn primary">Изучить бизнес</a><a href="#calc" class="btn secondary">Рассчитать дивиденды</a></div>
+<p class="iv-fine">Проект готовится к пилоту. Приём инвестиций не открыт.</p></div>
+<div><img class="iv-photo" src="assets/gusto-hero-concept.webp" width="1376" height="768" alt="Концепция автоматической кофейни GUSTO"><div class="iv-facts"><div><b>3</b>рабочих прототипа</div><div><b>Астана</b>первый город пилота</div></div></div></div></section>
+<section class="iv-area" id="model"><div class="wrap"><small>Бизнес-модель</small><h2>Что будет расти вместе с сетью</h2>
+<div class="iv-steps"><div><em>01</em><h3>Продажи напитков</h3>На своих точках проверим, какие локации дают повторные покупки и сколько стаканов продаёт один аппарат.</div>
+<div><em>02</em><h3>Поставки партнёрам</h3>Планируем продавать аппараты франчайзи и регулярно поставлять ингредиенты и упаковку по стандарту GUSTO.</div>
+<div><em>03</em><h3>Продукты под своим брендом</h3>Фасованный кофе, какао и топпинги позволят предложить гостям любимые вкусы и за пределами кофейни.</div></div>
+<div class="button-row"><a class="btn primary" href="business-model.html">Разобрать бизнес-модель</a><a class="btn secondary" href="roadmap.html">Проверить этапы запуска</a></div></div></section>
+<section class="iv-area iv-warm" id="account"><div class="wrap iv-grid"><div><small>Для лидеров сообществ</small><h2>Соберите аудиторию на встречу с GUSTO</h2>
+<p>Вы выбираете тему и приглашаете людей. Команда GUSTO показывает продукт и отвечает на вопросы. В кабинете можно будет увидеть, сколько гостей дошло до встречи и кому нужны материалы.</p>
+<div class="iv-buttons" id="events"><button aria-pressed="true">Презентация</button><button aria-pressed="false">Обучение команды</button></div>
+<p class="iv-fine">Демонстрационные данные. Реферальные выплаты не запущены. Для участия в проекте приглашать других не требуется.</p></div>
+<div class="iv-demo"><small>Личный кабинет · демо</small><h3 id="topic">Знакомство с GUSTO</h3><div id="code"></div><div id="bars"></div><a href="#calc">Открыть калькулятор дивидендов →</a></div></div></section>
+<section id="calc" class="iv-area"><div class="wrap"><small id="case">Учебный пример · условная компания</small>
+<h2>Как сумма вложения влияет на дивиденды?</h2>
+<p id="note">Задайте свои числа. Пример показывает механику распределения прибыли. Все значения условны и не описывают предложение GUSTO.</p>
+<div class="iv-grid"><div class="iv-fields">
+<label>Сумма вложения, $<input id="amount" type="number" min="0" step="any" value="1000"></label>
+<div class="iv-buttons" id="quick"><button>100</button><button>500</button><button>1000</button><button>5000</button></div>
+<label>Оценка компании после раунда, $<input id="valuation" type="number" min="0.01" step="any" value="10000000"></label>
+<label>Прибыль за год, доступная для распределения, $<input id="profit" type="number" min="0" step="any" value="500000"></label>
+<label>На дивиденды <output id="pct">30%</output><input id="rate" type="range" min="0" max="100" step="1" value="30"></label>
+<div class="iv-buttons"><button id="zero">Без выплат</button><button id="reset">Исходный пример</button></div></div>
+<div class="iv-result" aria-live="polite">
+<span>Ваши дивиденды за год до налогов</span><strong id="annual"></strong><span id="err"></span>
+<div id="metrics"><div>Доля в компании <b id="share"></b></div><div>Дивиденды всем акционерам <b id="pool"></b></div><div>К сумме вложения за год <b id="yield"></b></div>
+<div class="iv-chart"><span id="dist"></span></div><div><span id="out"></span><span id="kept"></span></div></div>
+<p>Если доступной прибыли нет или принято решение её сохранить, выплата составит $0. Возможна потеря вложений.</p>
+</div></div>
+<details><summary>Как проверить расчёт</summary><p>Доля равна сумме вложения, делённой на оценку после раунда. Дивиденды за год равны доступной прибыли, умноженной на процент распределения и вашу долю. Предполагаются одинаковые права акций, единая цена и отсутствие последующего размытия. Комиссии и личные налоги не учтены. При убытке укажите ноль.</p></details></div></section><section class="iv-area iv-warm"><div class="wrap"><small>Следующий шаг</small><h2>Что проверить до решения</h2>
+<details open><summary>Что получит инвестор?</summary><p>Условия участия пока прорабатываются. До принятия решения важно проверить, кто выпускает акции, какие у них права и за счёт каких компаний формируется прибыль.</p></details>
+<details><summary>Когда появятся дивиденды?</summary><p>Даты и суммы не определены. Расходы на расширение сети могут потребовать всей прибыли. Рост продаж сам по себе не означает выплату.</p></details>
+<details><summary>Можно ли вернуть вложения?</summary><p>Выкуп и возможность быстро продать долю не гарантированы. Условия выхода должны быть определены до открытия раунда.</p></details>
+<div class="button-row"><a class="btn primary" href="roadmap.html">Посмотреть план пилота</a><button type="button" class="btn secondary" id="save">Скачать вопросы для встречи</button></div></div></section></main><footer class="footer"><div class="wrap footer-main"><a class="wordmark" href="index.html#home" aria-label="GUSTO — главная"><img src="assets/gusto-logo-8a-espresso.svg" alt="GUSTO" width="640" height="270" loading="lazy"></a><small>Визуальный прототип сайта. Не является инвестиционной офертой.</small><small>GUSTO.LTD</small></div></footer>
+</body>
+</html>
