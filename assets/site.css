@@ -235,3 +235,20 @@
 .sales-path li+li:before{content:'→';color:#945f39;margin-right:10px}
 @media(min-width:681px) and (max-width:1020px){.sales-assistant{grid-template-columns:40% 60%}.sales-assistant .tech-content{padding:28px 24px 28px 10px}.sales-assistant .feature-image img{object-position:79% center}}
 @media(max-width:680px){.sales-assistant .feature-image img{object-position:85% center}.sales-assistant .sales-label{font-size:12px}.sales-path{font-size:14px;gap:6px}.sales-path li+li:before{margin-right:6px}}
+
+/* Feather only the media layer so headings, controls and captions stay crisp. */
+.categories,.categories .category:nth-child(n),.tech-section .tech-card,.feature-image,.category-image{
+ border:0;border-radius:0;box-shadow:none;background:transparent
+}
+.feature-image,.category-image{background:linear-gradient(140deg,#f6f3ed,#e9e3d9)}
+.sales-assistant .feature-image{background:transparent}
+.biz-hero-image img,.biz-supply-visual img,.fr .split img{border-radius:0;display:block}
+.hero-visual img,.category-image,.feature-image,.biz-hero-image img,.biz-supply-visual img,.fr .split img,.fr .cover::before{
+ --fade-x:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.15) 2%,rgba(0,0,0,.85) 8%,black 11%,black 89%,rgba(0,0,0,.85) 92%,rgba(0,0,0,.15) 98%,transparent);
+ --fade-y:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.15) 2%,rgba(0,0,0,.85) 8%,black 11%,black 89%,rgba(0,0,0,.85) 92%,rgba(0,0,0,.15) 98%,transparent);
+ -webkit-mask-image:var(--fade-x),var(--fade-y);
+ -webkit-mask-composite:source-in;
+ mask-image:var(--fade-x),var(--fade-y);mask-composite:intersect
+}
+.hero-visual img{--fade-x:linear-gradient(90deg,transparent,#000 26%,#000 90%,transparent)}
+@media(max-width:680px){.hero-visual img{--fade-x:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}}
