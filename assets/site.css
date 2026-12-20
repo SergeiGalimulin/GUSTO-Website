@@ -1,5 +1,5 @@
 @font-face{font-family:Nunito;src:url('fonts/nunito-variable.woff2') format('woff2');font-style:normal;font-weight:200 1000;font-display:swap}
-:root{--ink:#3B302A;--muted:#655D54;--cream:#F5F2EB;--white:#FFFFFF;--line:#E7E1D7;--deep:#3B302A;--accent:#B0774C;--warm:#E7E1D7;--max:1360px}
+:root{--ink:#3B302A;--muted:#655D54;--cream:#F7EEE4;--white:#FFFFFF;--line:#E7E1D7;--deep:#3B302A;--accent:#B0774C;--warm:#EFE2D2;--max:1360px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;color:var(--ink);background:var(--white);font-family:Nunito,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}button,a{font:inherit}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.wrap{max-width:var(--max);padding-inline:48px;margin:auto}.header{background:var(--white);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;gap:30px;min-height:84px}.wordmark{font-size:38px;line-height:1;font-weight:900;letter-spacing:-3px;white-space:nowrap;display:inline-flex;align-items:baseline;color:#35291d}.wordmark i{width:7px;height:7px;border-radius:50%;background:var(--accent);margin-left:3px}.links{display:flex;align-items:center;justify-content:center;flex:1;gap:22px;white-space:nowrap;font-size:14px;font-weight:600}.links a:hover{color:var(--accent)}.tools{display:flex;align-items:center;gap:19px;white-space:nowrap}.lang{font-size:14px;color:var(--muted);font-weight:bold}.login{border:1px solid var(--deep);border-radius:4px;padding:10px 15px;background:transparent;color:var(--deep);font-size:14px;font-weight:600;cursor:default}
 .hero{background:var(--cream);padding-block:52px 60px}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:stretch}.hero-copy{min-width:0;display:flex;flex-direction:column;justify-content:center;padding:32px 0 34px}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);margin:0 0 24px}.hero h1{hyphens:auto;overflow-wrap:break-word;font-size:clamp(44px,5.25vw,77px);line-height:1.03;letter-spacing:-.06em;font-weight:600;margin:0 0 26px;max-width:740px}.intro{font-size:19px;color:var(--muted);max-width:550px;line-height:1.6;margin:0 0 30px}.button-row{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 28px;border:1px solid transparent;border-radius:4px;font-size:15px;font-weight:700;transition:background .2s,color .2s;white-space:nowrap}.btn.primary{background:var(--deep);color:#fff}.btn.primary:hover{background:#2B221E}.btn.secondary{border-color:var(--deep);color:var(--deep);background:transparent}.btn.secondary:hover{background:var(--cream)}.status{font-size:14px;color:var(--muted);margin:22px 0 0;display:flex;align-items:center;gap:9px}.status::before{content:"";width:7px;height:7px;background:var(--accent);border-radius:50%;flex:none}
 .photo-slot{min-height:500px;position:relative;overflow:hidden;background:linear-gradient(146deg,#eadfce 0%,#e0d1bc 60%,#d1b99d 100%);border-radius:6px;isolation:isolate;display:grid;place-items:center}.photo-slot::before{content:"";position:absolute;inset:9% 12%;border:1px solid rgba(95,73,49,.19);border-radius:48% 48% 7px 7px;z-index:-1;background:linear-gradient(160deg,rgba(255,255,255,.34),transparent 80%)}.photo-slot::after{content:"";position:absolute;bottom:0;left:0;right:0;height:19%;background:linear-gradient(0deg,rgba(95,73,49,.1),transparent);z-index:-1}.placeholder{color:#65533e;text-align:center;padding:25px;max-width:310px}.picture-icon{width:52px;height:40px;border:1.5px solid #78654f;border-radius:5px;position:relative;margin:0 auto 20px;overflow:hidden}.picture-icon::before{content:"";position:absolute;right:9px;top:7px;width:8px;height:8px;border:1.5px solid #78654f;border-radius:50%}.picture-icon::after{content:"";position:absolute;left:10px;bottom:-18px;width:35px;height:35px;transform:rotate(45deg);border:1.5px solid #78654f}.placeholder strong{font-size:17px;font-weight:600;display:block}.placeholder small{font-size:14px;display:block;opacity:.85;margin-top:5px}
@@ -12,13 +12,13 @@
 
 /* Homepage iteration 01: product imagery and technology capabilities */
 .category{flex-direction:column;align-items:stretch;justify-content:flex-start;gap:16px;min-width:0;padding:16px 16px 20px}
-.category-image,.feature-image{display:grid;place-items:center;overflow:hidden;border:1px solid rgba(59,48,42,.16);border-radius:4px;background:linear-gradient(145deg,#F5F2EB,#E7E1D7);color:#776653}
+.category-image,.feature-image{display:grid;place-items:center;overflow:hidden;border:1px solid rgba(59,48,42,.16);border-radius:4px;background:linear-gradient(145deg,var(--cream),var(--warm));color:#776653}
 .category-image{aspect-ratio:4/5;width:100%}
 .category-image .picture-icon,.feature-image .picture-icon{opacity:.55;margin:0}
 .category span{display:block;min-height:2.5em}
 .tech-section{padding-top:0}.tech-card+.tech-card{margin-top:18px}
 .tech-card{display:grid;grid-template-columns:1.04fr .96fr;gap:0;align-items:stretch;border:1px solid var(--line);border-radius:5px;overflow:hidden;background:var(--cream)}
-.feature-image{margin:18px;min-height:320px;position:relative;background:linear-gradient(135deg,#F5F2EB,#E7E1D7)}
+.feature-image{margin:18px;min-height:320px;position:relative;background:linear-gradient(135deg,var(--cream),var(--warm))}
 .feature-image .placeholder{padding:16px}
 .feature-image .picture-icon{margin:0 auto 12px}
 .feature-image small{font-size:13px}
@@ -240,7 +240,7 @@
 .categories,.categories .category:nth-child(n),.tech-section .tech-card,.feature-image,.category-image{
  border:0;border-radius:0;box-shadow:none;background:transparent
 }
-.feature-image,.category-image{background:linear-gradient(140deg,#f6f3ed,#e9e3d9)}
+.feature-image,.category-image{background:linear-gradient(140deg,var(--cream),var(--warm))}
 .sales-assistant .feature-image{background:transparent}
 .biz-hero-image img,.biz-supply-visual img,.fr .split img{border-radius:0;display:block}
 .hero-visual img,.category-image,.feature-image,.biz-hero-image img,.biz-supply-visual img,.fr .split img,.fr .cover::before{
