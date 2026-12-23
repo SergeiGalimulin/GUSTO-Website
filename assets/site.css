@@ -252,3 +252,13 @@
 }
 .hero-visual img{--fade-x:linear-gradient(90deg,transparent,#000 26%,#000 90%,transparent)}
 @media(max-width:680px){.hero-visual img{--fade-x:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}}
+
+/* Homepage: 4:3 mall render */
+.hero-visual img{--fade-y:linear-gradient(180deg,transparent,#000 7%,#000 95%,transparent);filter:none}
+@media(min-width:801px){
+ .hero-visual img{--fade-x:linear-gradient(90deg,transparent 13%,rgba(0,0,0,.1) 32%,#000 62%,#000 90%,transparent);max-width:76%;height:auto;max-height:100%;top:50%;transform:translateY(-50%)}
+}
+@media(max-width:800px){
+ .hero-visual{aspect-ratio:4/3}
+ .hero-visual img{object-fit:contain;--fade-x:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+}

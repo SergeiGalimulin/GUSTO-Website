@@ -8,6 +8,7 @@ const files = [
   "assets/gusto-9.svg",
   "assets/gusto-9b.svg",
   "assets/gusto-branded-products-concept.webp",
+  "assets/gusto-hero-mall.webp",
   "assets/gusto-hero-concept.webp",
   "assets/investors.css",
   "assets/investors.js",
