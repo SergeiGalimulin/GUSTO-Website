@@ -262,3 +262,17 @@
  .hero-visual{aspect-ratio:9/16}
  .hero-visual :is(img,video){object-fit:contain;--fade-x:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
 }
+
+/* Match the hero's edge fades to the actual video bounds. */
+@media(max-width:680px){
+ #assistant{margin-inline:-22px;grid-template-columns:minmax(0,1fr)}
+ #assistant .tech-content{margin-inline:22px}
+ #assistant .feature-image{
+   width:100%;margin:12px 0;aspect-ratio:4/3;
+   --fade-x:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
+   --fade-y:linear-gradient(180deg,transparent,#000 7%,#000 95%,transparent)
+ }
+}
+.video-start{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);z-index:2;pointer-events:auto;border:1px solid #fff9;border-radius:50%;width:52px;height:52px;background:#302219cf;color:white;font-size:21px;cursor:pointer}
+.hero-visual:has(.video-start:not([hidden])){z-index:0}
+@media(min-width:801px){.hero-visual .video-start{left:78%}}
