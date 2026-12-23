@@ -1,0 +1,27 @@
+import {mkdir,copyFile,rm} from "node:fs/promises";
+import {dirname} from "node:path";
+const files = [
+  "assets/fonts/Nunito-OFL.txt",
+  "assets/fonts/nunito-variable.woff2",
+  "assets/franchise.css",
+  "assets/franchise.js",
+  "assets/gusto-9.svg",
+  "assets/gusto-9b.svg",
+  "assets/gusto-branded-products-concept.webp",
+  "assets/gusto-hero-concept.webp",
+  "assets/investors.css",
+  "assets/investors.js",
+  "assets/site.css",
+  "assets/site.js",
+  "business-model.html",
+  "franchise.html",
+  "index.html",
+  "investors.html",
+  "roadmap.html"
+];
+const output = new URL("./dist/", import.meta.url);
+await rm(output, {recursive:true,force:true});
+for (const path of files) {
+  await mkdir(new URL(dirname(path)+"/",output),{recursive:true});
+  await copyFile(new URL(path,import.meta.url), new URL(path,output));
+}
