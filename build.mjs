@@ -1,6 +1,8 @@
 import {mkdir,copyFile,rm} from "node:fs/promises";
 import {dirname} from "node:path";
 const files = [
+  "assets/desktop.mp4", "assets/desktop.webm", "assets/desktop.webp",
+  "assets/mobile.mp4", "assets/mobile.webm", "assets/mobile.webp",
   "assets/fonts/Nunito-OFL.txt",
   "assets/fonts/nunito-variable.woff2",
   "assets/franchise.css",

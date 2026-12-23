@@ -27,3 +27,27 @@
     if (event.matches) setOpen(false);
   });
 })();
+
+;(() => {
+  const video = document.querySelector('.hero-visual video');
+  if (!video) return;
+  const mobile = matchMedia('(max-width:800px)');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  function refresh() {
+    const base = mobile.matches ? 'assets/mobile' : 'assets/desktop';
+    video.poster = base + '.webp';
+    video.replaceChildren();
+    if (!reduced.matches) {
+      for (const ext of ['mp4', 'webm']) {
+        const source = document.createElement('source');
+        source.src = base + '.' + ext;
+        source.type = 'video/' + ext;
+        video.append(source);
+      }
+    }
+    video.load();
+  }
+  mobile.addEventListener('change', refresh);
+  reduced.addEventListener('change', refresh);
+  refresh();
+})();
