@@ -49,3 +49,9 @@
 .iv-paths p{margin:10px 0 14px}
 .iv-volume{font-size:15px}.iv-source,.iv-pool{padding:20px}
 }
+
+.proof-intro{margin-bottom:40px}.proof-intro figure{margin:0}.proof-intro figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.iv #events :is(a.pitch,button){display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;min-height:44px;background:var(--warm);color:var(--ink);border-radius:24px;padding:11px 16px;text-decoration:none;transition:background .16s,color .16s}
+.iv #events .pitch span{font-size:11px;letter-spacing:.06em}
+.iv #events :is(a.pitch,button):is(:hover,:focus-visible),.iv #events button[aria-pressed=true]{background:var(--deep);color:white}
+.iv #events button[aria-pressed=true]:hover{background:#985029}

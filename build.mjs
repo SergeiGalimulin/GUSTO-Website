@@ -28,6 +28,9 @@ const files = [
   "assets/patent-ea.webp",
   "assets/gusto-prototypes.webp",
   "assets/roadmap.css",
+  "assets/gusto-water.webp",
+  "assets/gusto-pilot.webp",
+  "assets/GUSTO-Pilot.pdf",
   "roadmap.html"
 ];
 const output = new URL("./dist/", import.meta.url);
