@@ -1,28 +1,23 @@
 (()=>{
 const el=id=>document.getElementById(id);
-const money=n=>new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2,minimumFractionDigits:2}).format(n)+' $';
+const amount=el('amount'),quick=[...el('quick').querySelectorAll('button')];
 function draw(){
- const [a,v,p,r]=['amount','valuation','profit','rate'].map(id=>el(id).valueAsNumber);
- el('pct').textContent=r+'%';
- const valid=[a,v,p,r].every(Number.isFinite)&&v>=.01&&a>=0&&a<=v&&p>=0&&p<=1e12&&v<=1e12;
- el('metrics').hidden=!valid;
- el('err').textContent=valid?'':'Проверьте поля. Оценка должна быть положительной и не меньше вложения. Допустимы суммы от 0 до 1 трлн долларов.';
- if(!valid){el('annual').textContent='—';return}
- const share=a/v,pool=p*r/100,annual=pool*share;
- el('annual').textContent=money(annual);
- el('pool').textContent=money(pool);
- el('share').textContent=(share*100).toLocaleString('ru-RU',{maximumSignificantDigits:6})+'%';
- el('yield').textContent=a?(annual/a*100).toLocaleString('ru-RU',{maximumFractionDigits:3})+'%':'—';
- el('dist').style.width=(p?r:0)+'%';
- el('out').textContent=p?'Выплатить '+r+'%':'Прибыль равна нулю';
- el('kept').textContent=p?'Оставить '+(100-r)+'%':'';
+ const n=amount.valueAsNumber,ok=Number.isInteger(n)&&n>=100&&n<=10000000&&n%100===0;
+ el('err').hidden=ok;
+ el('err').textContent=ok?'':'Введите сумму от $100 до $10 000 000 с шагом $100.';
+ amount.setAttribute('aria-invalid',String(!ok));
+ el('metrics').hidden=!ok;
+ el('share').textContent=ok?(n/100000).toLocaleString('ru-RU',{maximumFractionDigits:6})+'%':'—';
+ quick.forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.amount===n)));
+ if(ok){
+ el('packs').textContent=(n/100).toLocaleString('ru-RU');
+ el('shares').textContent=n.toLocaleString('ru-RU');
+ }
 }
-['amount','valuation','profit','rate'].forEach(id=>el(id).oninput=draw);
-el('quick').onclick=e=>{if(e.target.tagName==='BUTTON'){el('amount').value=e.target.textContent;draw()}};
-el('zero').onclick=()=>{el('rate').value=0;draw()};
-el('reset').onclick=()=>{document.querySelectorAll('#calc input').forEach(n=>n.value=n.defaultValue);draw()};
+amount.addEventListener('input',draw);
+quick.forEach(b=>b.onclick=()=>{amount.value=b.dataset.amount;draw()});
 draw();
-if(!el('events'))return;
+
 const btns=[...el('events').querySelectorAll('button')];
 function demo(i){
  btns.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
