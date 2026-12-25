@@ -1,22 +1,34 @@
 (()=>{
 const el=id=>document.getElementById(id);
 const amount=el('amount'),quick=[...el('quick').querySelectorAll('button')];
+// 2027–2029, conditional amounts per dollar invested. Round only for display.
+const payments=[0.04256381704747822,0.8481382617968193,0.869449271183646];
+const exitPrice=12.32826470623732;
+const number=(n,d=0)=>n.toLocaleString('ru-RU',{minimumFractionDigits:d,maximumFractionDigits:d});
+const money=n=>'$'+number(n,2);
 function draw(){
  const n=amount.valueAsNumber,ok=Number.isInteger(n)&&n>=100&&n<=1875000&&n%100===0;
  el('err').hidden=ok;
  el('err').textContent=ok?'':'Введите сумму от $100 до $1 875 000 с шагом $100.';
  amount.setAttribute('aria-invalid',String(!ok));
- el('metrics').hidden=!ok;
- if(!ok)el('ownership').textContent='—';
+ el('metrics').hidden=el('schedule').hidden=!ok;
  quick.forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.amount===n)));
- if(ok){
- const share=n/9375000, dividend=50000*share;
- el('ownership').textContent=(share*100).toLocaleString('ru-RU',{maximumFractionDigits:10})+'%';
- el('annual').textContent='$'+dividend.toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2});
- el('yield').textContent=(dividend/n*100).toLocaleString('ru-RU',{maximumFractionDigits:3})+'%';
- el('packs').textContent=(n/100).toLocaleString('ru-RU');
- el('shares').textContent=n.toLocaleString('ru-RU');
- }
+ if(!ok){el('ownership').textContent='—';return}
+ el('ownership').textContent=(n*100/9375000).toLocaleString('ru-RU',{maximumFractionDigits:10})+'%';
+ el('units').textContent=number(n/100)+' / '+number(n);
+ let total=0;
+ payments.forEach((v,i)=>{
+  total+=n*v;
+  el('yr'+i).textContent=money(n*v);
+  el('sum'+i).textContent=money(total);
+ });
+ const value=n*exitPrice;
+ el('annual').textContent=money(total);
+ el('yield').textContent=number(total/n*100,2)+'%';
+ el('valuation').textContent=money(value);
+ el('gain').textContent=money(value-n);
+ el('proceeds').textContent=money(total+value);
+ el('net').textContent=money(total+value-n);
 }
 amount.addEventListener('input',draw);
 quick.forEach(b=>b.onclick=()=>{amount.value=b.dataset.amount;draw()});
