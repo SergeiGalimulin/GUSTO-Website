@@ -23,6 +23,11 @@ const files = [
   "franchise.html",
   "index.html",
   "investors.html",
+  "assets/patent-module.webp",
+  "assets/patent-water.webp",
+  "assets/patent-ea.webp",
+  "assets/gusto-prototypes.webp",
+  "assets/roadmap.css",
   "roadmap.html"
 ];
 const output = new URL("./dist/", import.meta.url);

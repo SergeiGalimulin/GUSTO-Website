@@ -11,7 +11,7 @@
 <link rel="preload" href="assets/fonts/nunito-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css?v=almond03">
 <script src="assets/site.js" defer></script>
-<link rel="stylesheet" href="assets/investors.css?v=astana25"><script defer src="assets/investors.js?v=astana25"></script></head>
+<link rel="stylesheet" href="assets/investors.css?v=astana25"><script defer src="assets/investors.js?v=round20"></script></head>
 <body>
 <header class="header">
 <div class="wrap nav">
@@ -61,18 +61,18 @@
 <div class="iv-steps iv-income"><div><small>Для партнёра</small><h3>Реферальное вознаграждение</h3><p>Умеете собирать аудиторию? Планируем вознаграждать партнёров за организацию встреч и обучение команд. Это отдельная работа, которой можно заниматься и без акций.</p><a href="#account">Посмотреть кабинет партнёра →</a><p class="iv-fine">Выплаты ещё не запущены. Условия программы готовятся.</p></div>
 <div><small>Для акционера</small><h3>Дивиденды</h3><p>Чтобы участвовать в распределении прибыли, не нужно обслуживать точки или искать клиентов. Когда компания объявляет дивиденды, размер выплаты зависит от количества и прав ваших акций.</p><p class="iv-fine">На этапе запуска прибыль планируем направлять на развитие. Выплаты не гарантированы.</p></div>
 <div><small>Для акционера</small><h3>Продажа акций</h3><p>Если бизнес вырастет и покупатель предложит цену выше цены покупки, при продаже вы заработаете на разнице.</p><p class="iv-fine">Цена может снизиться. Условия продажи ещё не утверждены, покупатель и обратный выкуп не гарантированы.</p></div></div></div></section>
-<section class="iv-area" id="calc"><div class="wrap"><small>Калькулятор пакета</small>
-<h2>Сколько акций в вашем пакете?</h2>
-<p>Для предварительного расчёта берём 100 обыкновенных акций за $100. Окончательная цена, размер пакета и условия выпуска GUSTO ещё не утверждены.</p>
+<section class="iv-area" id="calc"><div class="wrap"><small>Калькулятор инвестора</small>
+<h2>Какой будет ваша доля в GUSTO?</h2>
+<p>Мы готовим к запуску 50 точек в Астане. Рассчитайте свою долю на старте пилотной сети. Каждые $100 в модели раунда — это 100 обыкновенных акций GUSTO.</p>
 <div class="iv-grid"><div class="iv-fields">
-<label for="amount">Сумма вложения, $<input id="amount" type="number" inputmode="numeric" min="100" step="100" max="10000000" value="100" aria-describedby="hint err"></label>
+<label for="amount">Сумма вложения, $<input id="amount" type="number" inputmode="numeric" min="100" step="100" max="1875000" value="100" aria-describedby="hint err"></label>
 <div class="iv-buttons" id="quick"><button type="button" data-amount="100">$100</button><button type="button" data-amount="500">$500</button><button type="button" data-amount="1000">$1 000</button><button type="button" data-amount="5000">$5 000</button></div>
 <div id="err" role="alert" hidden></div>
-<p id="hint" class="iv-fine">Шаг расчёта — $100. Калькулятор не оформляет покупку и не бронирует акции.</p></div>
-<div class="iv-result" aria-live="polite"><span>Количество акций по расчёту</span><strong id="shares">100</strong>
-<div id="metrics"><div>Пакетов по $100<b id="packs">1</b></div><div>Доля в компании<b>После утверждения выпуска</b></div><div>Дивиденды за первый год<b>Не объявлены</b></div></div>
-<p>На запуске планируем реинвестировать прибыль. За первый год выплат может не быть. Размер будущей выплаты определяется решением о распределении прибыли.</p></div></div>
-<details><summary>Как узнать свою долю и размер дивидендов?</summary><p>При одинаковых правах акций ваша доля равна числу ваших акций, делённому на их общее количество после выпуска. Для расчёта дивидендов эту долю умножают на сумму, выделенную акционерам. Объём выпуска и размер выплат пока не определены.</p></details></div></section>
+<p id="hint" class="iv-fine">Выберите сумму или введите свою с шагом $100. Вы увидите размер пакета и расчёт дивидендов за первые 12 месяцев.</p></div>
+<div class="iv-result" aria-live="polite"><span>Ваша доля в GUSTO после раунда</span><strong id="ownership" style="font-size:clamp(23px,4.2vw,52px)">—</strong>
+<div id="metrics"><div>Пакетов по $100<b id="packs"></b></div><div>Обыкновенных акций<b id="shares"></b></div><div>Дивиденды за первый год при полном распределении<b id="annual" style="color:#ffbd62"></b></div><div>Дивидендная доходность<b id="yield"></b></div></div>
+<p>Расчёт при условной чистой прибыли $50 000, доступной для выплаты. В этом сценарии акционеры получают 100% этой суммы. Выплаты не гарантированы и могут быть нулевыми.</p></div></div>
+<details><summary>Как мы рассчитываем долю и дивиденды?</summary><p>В модели на инвесторов приходится 20% компании. После полного размещения всего 9 375 000 акций с равными правами. Делим число ваших акций на общее количество и умножаем полученную долю на $50 000. Из этой суммы всем инвесторам раунда вместе приходится $10 000. Расчёт ведём до личных налогов, без округления доли.</p><p>$50 000 — пример для расчёта, а не прогноз. Прибыль первого года зависит от темпа установки аппаратов, продаж в пилотной сети, внешних поставок кофе, расходов и налогов. Для выплаты потребуется решение о распределении прибыли. Условия выпуска ещё не утверждены. Покупка акций на сайте недоступна.</p></details></div></section>
 <section class="iv-area iv-warm" id="flow"><div class="wrap"><small>От вложений к доходу</small>
 <h2>Как пилотная сеть будет зарабатывать</h2>
 <figure class="iv-flow" aria-label="Связь финансирования пилота, розницы, поставок и опта с дивидендами">

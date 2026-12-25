@@ -1,0 +1,12 @@
+.certificates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px;margin-top:22px}
+.certificate{display:flex;align-items:center;gap:clamp(12px,2vw,28px);background:linear-gradient(125deg,#ede0cf,#fff8eb);padding:22px;border-radius:16px;color:#563527;text-decoration:none}
+.certificate img{width:clamp(84px,40%,155px);height:auto;transform:rotate(-3deg);box-shadow:0 6px 16px #5635272b;transition:transform .2s}
+.certificate:hover img,.certificate:focus-visible img{transform:rotate(0) scale(1.05)}
+.certificate span{font-size:15px;line-height:1.35}
+.certificate b,.certificate u{display:block}
+.certificate b{font-size:clamp(17px,2vw,24px);margin:5px 0 16px}
+.certificate u{font-weight:700;text-underline-offset:4px}
+.evolution{margin:22px 0 0;max-width:800px}
+.evolution img{display:block;width:100%;height:auto;border-radius:16px}
+.evolution figcaption{font-size:15px;color:var(--muted);margin-top:10px}
+@media(max-width:500px){.certificate{padding:14px}.certificate span{font-size:13px}.certificate b{font-size:15px}.certificate img{width:36%}}

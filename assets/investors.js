@@ -2,14 +2,18 @@
 const el=id=>document.getElementById(id);
 const amount=el('amount'),quick=[...el('quick').querySelectorAll('button')];
 function draw(){
- const n=amount.valueAsNumber,ok=Number.isInteger(n)&&n>=100&&n<=10000000&&n%100===0;
+ const n=amount.valueAsNumber,ok=Number.isInteger(n)&&n>=100&&n<=1875000&&n%100===0;
  el('err').hidden=ok;
- el('err').textContent=ok?'':'Введите сумму от $100 до $10 000 000 с шагом $100.';
+ el('err').textContent=ok?'':'Введите сумму от $100 до $1 875 000 с шагом $100.';
  amount.setAttribute('aria-invalid',String(!ok));
  el('metrics').hidden=!ok;
- if(!ok)el('shares').textContent='—';
+ if(!ok)el('ownership').textContent='—';
  quick.forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.amount===n)));
  if(ok){
+ const share=n/9375000, dividend=50000*share;
+ el('ownership').textContent=(share*100).toLocaleString('ru-RU',{maximumFractionDigits:10})+'%';
+ el('annual').textContent='$'+dividend.toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2});
+ el('yield').textContent=(dividend/n*100).toLocaleString('ru-RU',{maximumFractionDigits:3})+'%';
  el('packs').textContent=(n/100).toLocaleString('ru-RU');
  el('shares').textContent=n.toLocaleString('ru-RU');
  }
