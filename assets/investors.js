@@ -7,7 +7,7 @@ function draw(){
  el('err').textContent=ok?'':'Введите сумму от $100 до $10 000 000 с шагом $100.';
  amount.setAttribute('aria-invalid',String(!ok));
  el('metrics').hidden=!ok;
- el('share').textContent=ok?(n/100000).toLocaleString('ru-RU',{maximumFractionDigits:6})+'%':'—';
+ if(!ok)el('shares').textContent='—';
  quick.forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.amount===n)));
  if(ok){
  el('packs').textContent=(n/100).toLocaleString('ru-RU');
