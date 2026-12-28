@@ -31,6 +31,12 @@ const files = [
   "assets/gusto-water.webp",
   "assets/gusto-pilot.webp",
   "assets/GUSTO-Pilot.pdf",
+  "assets/team/sergei-galimulin.webp",
+  "assets/team/oleg-kistin.webp",
+  "assets/team/alexey-yasyuchenya.webp",
+  "assets/team/mikhail-tatarinov.webp",
+  "assets/team/pavel-sifulin.webp",
+  "assets/team.css",
   "roadmap.html"
 ];
 const output = new URL("./dist/", import.meta.url);
