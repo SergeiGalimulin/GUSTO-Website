@@ -45,3 +45,18 @@ for (const path of files) {
   await mkdir(new URL(dirname(path)+"/",output),{recursive:true});
   await copyFile(new URL(path,import.meta.url), new URL(path,output));
 }
+
+// The full roadmap owns the stage names, links and statuses in both summaries.
+import {readFile, writeFile} from "node:fs/promises";
+const roadmap=await readFile(new URL("roadmap.html",output),"utf8");
+const stages=[...roadmap.matchAll(/<details class="rm-phase (stage--\w+)" id="([\w-]+)"[^>]*data-short="([^"]+)" data-state="([^"]+)"/g)];
+if(stages.length!==3) throw Error("Check roadmap stages");
+const summary=stages.map(([,kind,id,title,status])=>
+  `<li class="stage ${kind}"><span class="stage-marker" aria-hidden="true"></span><strong><a href="roadmap.html#${id}">${title}</a></strong><span class="stage-status">${status}</span></li>`).join("");
+for(const name of ["index.html","investors.html"]){
+  const file=new URL(name,output);
+  const html=await readFile(file,"utf8");
+  const block=/<!-- roadmap:start -->[\s\S]*?<!-- roadmap:end -->/;
+  if(!block.test(html)) throw Error("Missing roadmap in "+name);
+  await writeFile(file,html.replace(block,summary));
+}

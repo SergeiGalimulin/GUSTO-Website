@@ -102,3 +102,27 @@
     checkVisibility();
   }
 })();
+
+(() => {
+  const tabs = document.querySelector('.rm-tabs');
+  if (!tabs) return;
+  const phases = [...document.querySelectorAll('.rm-phase')];
+  function show(mode, target) {
+    [...tabs.children].forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===mode)));
+    phases.forEach((phase,i)=>{
+      phase.hidden = mode!==0 && Math.min(i+1,3)!==mode;
+      phase.open = target ? phase===target : mode ? !phase.hidden : i===1;
+    });
+  }
+  tabs.hidden=false;
+  [...tabs.children].forEach((btn,i)=>btn.addEventListener('click',()=>{
+    if(location.hash) history.replaceState(null,'',location.pathname+location.search);
+    show(i);
+  }));
+  function jump(){
+    const target=phases.find(p=>'#'+p.id===location.hash);
+    if(target){show(0,target);target.scrollIntoView({block:'start'});}
+  }
+  window.addEventListener('hashchange',jump);
+  jump();
+})();
