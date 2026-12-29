@@ -36,6 +36,7 @@ const files = [
   "assets/team/alexey-yasyuchenya.webp",
   "assets/team/mikhail-tatarinov.webp",
   "assets/team/pavel-sifulin.webp",
+  "assets/team/alexander-yasyuchenya.webp",
   "assets/team.css",
   "roadmap.html"
 ];
