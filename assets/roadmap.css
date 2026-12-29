@@ -59,3 +59,22 @@
 .rm-tabs button{padding:8px 11px;font-size:13px}
 .rm-title,.rm-job strong{overflow-wrap:anywhere}
 }
+
+/* Prototype results belong only to the full history. */
+#history .rm-trials{margin:0 0 26px 54px;padding:clamp(18px,3vw,32px);background:var(--cream);border-radius:16px}
+.rm-trials h3{margin:0 0 10px;font-size:clamp(22px,3vw,28px);line-height:1.2;letter-spacing:-.02em}
+.rm-trials p{margin:0;font-size:17px;line-height:1.5}
+.rm-trials dl{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;margin:22px 0}
+.rm-trials dl div{display:flex;flex-direction:column-reverse;justify-content:end;gap:5px}
+.rm-trials dt,.rm-trials small{color:var(--muted);font-size:15px;line-height:1.4}
+.rm-trials dd{margin:0;font-size:clamp(21px,2.2vw,28px);line-height:1.15;font-weight:800}
+.rm-trials .rm-share{display:flex;align-items:center;gap:20px;padding:18px 0;border-block:1px solid var(--accent);margin-bottom:18px;font-weight:700}
+.rm-share strong{font-size:clamp(46px,6vw,72px);line-height:1;letter-spacing:-.04em;color:var(--deep)}
+.rm-trials small{display:block;margin-top:16px;font-size:14px}
+@media(max-width:680px){
+ #history .rm-trials{margin:0 0 14px}
+ .rm-trials dl{grid-template-columns:1fr}
+ .rm-trials .rm-share{display:block}
+ .rm-share strong{display:block;margin-bottom:10px}
+ .rm-trials p{font-size:16px}
+}
