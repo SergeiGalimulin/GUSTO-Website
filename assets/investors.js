@@ -2,8 +2,8 @@
 const el=id=>document.getElementById(id);
 const amount=el('amount'),quick=[...el('quick').querySelectorAll('button')];
 // 2027–2029, conditional amounts per dollar invested. Round only for display.
-const payments=[0.04256381704747822,0.8481382617968193,0.869449271183646];
-const exitPrice=12.32826470623732;
+const payments=[0.03072945702009972,0.8604671096179464,0.9075076969194432];
+const exitPrice=12.629318778790365;
 const number=(n,d=0)=>n.toLocaleString('ru-RU',{minimumFractionDigits:d,maximumFractionDigits:d});
 const money=n=>'$'+number(n,2);
 function draw(){
