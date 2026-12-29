@@ -6,11 +6,44 @@
 <title>Бизнес-модель — GUSTO</title>
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
-<meta name="description" content="Бизнес-модель и технологическая франчайзинговая экосистема GUSTO.">
+<meta name="description" content="Как GUSTO планирует зарабатывать на собственных точках, снабжении франчайзи, оптовых продажах и рекламе.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="preload" href="assets/fonts/nunito-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css?v=almond03">
 <script src="assets/site.js" defer></script>
+<style>
+.bm-proof,.bm-media{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,84px);align-items:center}
+.bm-proof{margin-bottom:clamp(42px,6vw,90px);background:var(--deep);color:white;border-radius:22px;overflow:hidden}
+.bm-proof img,.bm-media img{width:100%;display:block}
+.bm-proof img{height:100%;object-fit:cover}
+.bm-proof>div{padding:36px 36px 36px 0}
+.bm-proof h2,.bm-media h2{font-size:clamp(28px,3vw,44px);line-height:1.13;color:inherit;margin:0;text-wrap:balance}
+.bm-proof p,.bm-media p,.bm-benefit{font-size:18px;line-height:1.55}
+.bm-share{display:flex;align-items:center;gap:20px;margin:20px 0;line-height:1.4}
+.bm-share strong{font-size:clamp(45px,5vw,76px);letter-spacing:-.04em;color:#ffbe52}
+.bm-link{font-weight:800;text-decoration:underline;text-underline-offset:5px}
+.bm-proof .bm-link{color:#ffcf83}
+.bm-tree{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;position:relative;padding-top:46px}
+.bm-tree:before,.bm-tree:after,.bm-tree>div:before{content:"";position:absolute;background:#ac9076}
+.bm-tree:before{left:calc(12.5% - 6px);right:calc(12.5% - 6px);height:1px;top:23px}
+.bm-tree:after,.bm-tree>div:before{left:50%;width:1px;height:24px;top:0}
+.bm-tree>div:before{top:-23px}
+.bm-tree>div{position:relative;border-radius:15px;background:white;padding:22px 12px;text-align:center}
+.bm-tree h3,.bm-income h3,.bm-media dt{font-weight:800;line-height:1.22;margin:0;font-size:21px}
+.bm-tree h3{font-size:18px}
+.bm-tree p,.bm-income p,.bm-media dd{color:var(--muted);margin:10px 0 0;line-height:1.5}
+.bm-income{display:grid;grid-template-columns:1fr 1fr;gap:24px 5%;list-style:none;padding:0;counter-reset:stream}
+.bm-income li{display:flex;gap:18px;border-top:1px solid var(--line);padding-top:24px}
+.bm-income li:before{counter-increment:stream;content:counter(stream,decimal-leading-zero);font-size:24px;line-height:1.1;font-weight:800;color:#99582c}
+.bm-media img{aspect-ratio:16/9;object-fit:cover;border-radius:18px;margin-top:24px}
+.bm-label{display:block;color:#93512c;font-size:19px;font-weight:900;margin-bottom:12px}
+.bm-media dt{border-top:1px solid var(--line);padding-top:18px}
+.bm-media dd{margin-bottom:18px}
+.bm-benefit{max-width:860px;margin:26px 0 16px}
+@media(max-width:980px){.bm-tree{grid-template-columns:1fr 1fr;gap:14px;padding-top:18px}.bm-tree:before,.bm-tree:after,.bm-tree>div:before{display:none}.bm-proof img{height:auto}.bm-proof{gap:0}.bm-proof>div{padding:24px}.bm-share{flex-wrap:wrap;gap:6px}}
+@media(max-width:760px){.bm-proof,.bm-media,.bm-income{grid-template-columns:1fr}.bm-proof p,.bm-media p,.bm-benefit{font-size:16px}.bm-media dl{margin:0}.bm-income li{gap:12px}.bm-tree{grid-template-columns:1fr}.bm-tree>div{text-align:left;padding:16px 20px}.bm-tree p{margin-top:4px}}
+@media(max-width:370px){.business-page .biz-functions{grid-template-columns:1fr}.biz-function span{min-width:0;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 <header class="header">
@@ -32,9 +65,8 @@
 <section class="biz-hero"><div class="wrap biz-hero-grid">
 <div class="biz-hero-copy"><a class="back-link" href="index.html">← Главная</a>
 <h1>Единая экосистема.<br>Независимые предприниматели.</h1>
-<p>GUSTO создаёт международную технологическую франчайзинговую сеть автоматизированных точек питания, объединяющую собственные технологии, производство оборудования, поставки ингредиентов, цифровую инфраструктуру, маркетинг и обслуживание.</p>
-<p>В основе бизнес-модели — уникальное потребительское предложение, обеспечиваемое сочетанием собственных технологических решений и ноу-хау.</p>
-<p>Франчайзи развивают собственный бизнес, а GUSTO формирует инфраструктуру для его работы и масштабирования.</p></div>
+<p>GUSTO объединяет собственные технологии, производство оборудования и ингредиентов, сеть автоматизированных точек питания и цифровую рекламную платформу.</p>
+<p>Мы создаём инфраструктуру, которая помогает предпринимателям развивать свой бизнес, а GUSTO — зарабатывать на росте всей сети.</p></div>
 <figure class="biz-hero-image"><img src="assets/gusto-hero-concept.webp?v=leftsd" alt="Концепт автоматизированной точки GUSTO" width="1672" height="941" style="object-position:center" fetchpriority="high"><figcaption>Концепт автоматизированной точки GUSTO</figcaption></figure>
 </div></section>
 
@@ -43,10 +75,17 @@
 <div class="biz-features"><article class="biz-feature"><div class="biz-icon-wrap"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v6a4 4 0 0 0 8 0V3M7 3v18M17 3v18M17 3c-3 3-3 7 0 9h3V3"/></svg></div><h3>Мультипродуктовый формат</h3><p>Шесть категорий напитков и блюд в одном компактном аппарате.</p></article>
 <article class="biz-feature"><div class="biz-icon-wrap"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div><h3>Собственные технологии приготовления</h3><p>Приготовление продукции в момент заказа с использованием собственных технологий смешивания и рецептур.</p></article>
 <article class="biz-feature"><div class="biz-icon-wrap"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-3.8 5-7 8.7-7 13a7 7 0 0 0 14 0c0-4.3-3.2-8-7-13Z"/><path d="M8 15a4 4 0 0 0 4 4"/></svg></div><h3>Инновационная водоподготовка</h3><p>Собственные решения водоподготовки, включая технологию обогащения воды молекулярным водородом.</p><a href="index.html#water" style="text-decoration:underline;text-underline-offset:3px">О водородной воде →</a></article>
-<article class="biz-feature"><div class="biz-icon-wrap"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="4"/><path d="M12 2v4M8 16h8"/><circle cx="8" cy="11" r="1"/><circle cx="16" cy="11" r="1"/></svg></div><h3>Цифровой ассистент</h3><p>Единая интеллектуальная система: интерактивное общение, компьютерное зрение, анализ покупательского потока, персональные предложения и самостоятельное привлечение покупателей.</p></article>
-<article class="biz-feature"><div class="biz-icon-wrap"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4M11 19h2"/></svg></div><h3>Цифровая экосистема потребителя</h3><p>Мобильное приложение, программа лояльности и персональные предложения.</p></article>
+<article class="biz-feature"><div class="biz-icon-wrap"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="4"/><path d="M12 2v4M8 16h8"/><circle cx="8" cy="11" r="1"/><circle cx="16" cy="11" r="1"/></svg></div><h3>Цифровой ассистент</h3><p>С помощью компьютерного зрения ассистент замечает прохожих, приглашает их к диалогу и помогает выбрать продукт.</p></article>
+<article class="biz-feature"><div class="biz-icon-wrap"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4M11 19h2"/></svg></div><h3>Программа лояльности</h3><p>Планируем запустить мобильное приложение с персональными предложениями для повторных покупок.</p></article>
 <article class="biz-feature"><div class="biz-icon-wrap"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v6c0 5 4 8.5 9 10 5-1.5 9-5 9-10V6l-9-4Z"/><path d="m8 12 3 3 5-6"/></svg></div><h3>Единые стандарты качества</h3><p>Стандартизированные рецептуры, централизованные поставки ингредиентов и контроль процессов приготовления.</p></article></div>
-<p class="biz-note">Готовность и эффективность планируемых технологических решений будут проверены в ходе предсерийных испытаний и пилотной эксплуатации.</p>
+<p class="biz-note">Ключевые технологии GUSTO разработаны и реализованы в рабочих прототипах. Впереди предсерийные испытания и запуск пилотной сети.</p>
+</section>
+<section class="wrap bm-proof" aria-labelledby="proof-heading">
+<img loading="lazy" src="assets/gusto-prototypes.webp" width="1152" height="864" alt="Рабочие прототипы аппаратов GUSTO">
+<div><h2 id="proof-heading">Что показали испытания</h2>
+<p>Три прототипа GUSTO работали на реальных площадках. За 22 календарных месяца испытаний в меню зафиксировано 68 наименований.</p>
+<div class="bm-share"><strong>51%</strong><span>суммы учтённых операций при испытаниях приходится на продукты за пределами кофейного меню.</span></div>
+<a class="bm-link" href="roadmap.html">История разработки и испытаний →</a></div>
 </section>
 <section class="section biz-ecosystem" aria-labelledby="ecosystem-heading"><div class="wrap biz-section">
 <div class="biz-heading"><h2 id="ecosystem-heading">Экосистема GUSTO</h2></div>
@@ -54,28 +93,41 @@
   <div class="biz-parent"><img src="assets/gusto-9b.svg" alt="GUSTO" width="368" height="166"><p>Управляющая компания</p></div>
   <div class="biz-connector" aria-hidden="true"></div>
   <div class="biz-functions"><div class="biz-function"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l6 3V7l6 3V3h5l1 18H3Z"/><path d="M6 17h2m4 0h2m4 0h1"/></svg><span>Производство оборудования</span></div><div class="biz-function"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m3 7 9-4 9 4v10l-9 4-9-4V7Z"/><path d="m3 7 9 4 9-4M12 11v10M7.5 5l9 4"/></svg><span>Ингредиенты и логистика</span></div><div class="biz-function"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M8 21h8m-4-5v5"/></svg><span>Цифровые технологии</span></div><div class="biz-function"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l10 5V5L7 10H3Z"/><path d="m7 14 2 6h3M20 9l2-2m-2 8 2 2"/></svg><span>Централизованный маркетинг</span></div><div class="biz-function"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 16l4-5 4 2 5-7"/></svg><span>Аналитика и управление</span></div><div class="biz-function"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13v-2a9 9 0 0 1 18 0v2M21 16v2c0 2-3 3-6 3"/><rect x="2" y="11" width="5" height="7" rx="2"/><rect x="17" y="11" width="5" height="7" rx="2"/></svg><span>Сервис и поддержка</span></div></div>
-  <div class="biz-split" aria-hidden="true"></div>
-  <div class="biz-branches">
-    <article class="biz-branch"><div class="biz-branch-title"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m3 3-1 6c0 2 2 3 4 2 2 1 4 1 6 0 2 1 4 1 6 0 2 1 4 0 4-2l-1-6H3ZM4 12v9h16v-9M9 21v-6h6v6"/></svg><h3>Франчайзинговая сеть</h3></div><p>Независимые владельцы точек питания</p><div class="biz-branch-destination">Конечные потребители</div></article>
-    <article class="biz-branch"><div class="biz-branch-title"><svg class="biz-icon" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10 3 10h10l3-10H4ZM2 10h20M8 10l4-7 4 7M9 14v3m6-3v3"/></svg><h3>Продукция под брендом GUSTO</h3></div><p>Планируемые внешние продажи: фасованный кофе, какао, топпинги и другие ингредиенты.</p><div class="biz-branch-destination">Покупатели за пределами франчайзинговой сети</div></article>
-  </div>
-</div>
-<p class="biz-diagram-caption">GUSTO централизует ключевые операционные процессы, предоставляя франчайзи комплексную инфраструктуру для ведения собственного бизнеса.</p>
-</div></section>
+  <div class="bm-tree">
+<div><h3>Собственные точки</h3><p>Гости аппаратов</p></div><div><h3>Франчайзинговая сеть</h3><p>Предприниматели</p></div><div><h3>Внешние продажи</h3><p>Кофейни, рестораны и магазины</p></div><div><h3>GUSTO Media</h3><p>Бренды и организаторы событий</p></div>
+</div></div></div></section>
 <section class="section wrap biz-section" aria-labelledby="income-heading">
-<div class="biz-heading"><h2 id="income-heading">Наш доход связан с продажами сети</h2><p>В отличие от традиционной франчайзинговой модели, GUSTO ориентируется на регулярный доход от централизованных поставок ингредиентов и расходных материалов. В базовой модели оборудование предполагается реализовывать по расчётной себестоимости.</p></div>
-<div class="biz-fees"><div class="biz-fee"><strong>$0</strong><span>Паушальный взнос</span></div><div class="biz-fee"><strong>0%</strong><span>Роялти</span></div><div class="biz-fee"><strong>$0</strong><span>Абонентская плата</span></div><div class="biz-fee"><strong>$0</strong><span>Отдельная плата за поддержку</span></div></div>
-<div class="biz-fund"><strong>1%</strong><div><h3>Единый маркетинговый фонд</h3><p>От розничной выручки сети — на продвижение бренда.</p></div></div>
-<p class="biz-extra-income"><strong>Дополнительное направление развития:</strong> внешние продажи фасованной продукции под брендом GUSTO. Параметры этого направления предстоит проработать.</p>
-<p class="biz-emphasis">GUSTO заинтересована в увеличении продаж каждого франчайзи, поскольку развитие сети напрямую связано с объёмами регулярных поставок.</p>
-<ol class="biz-flow" aria-label="Целевая логика бизнес-модели"><li>Собственные технологии и ноу-хау</li><li>Потребительская ценность</li><li>Привлечение и удержание покупателей</li><li>Рост продаж франчайзинговой сети</li><li class="biz-flow-final">Рост регулярных поставок GUSTO</li></ol>
-<p class="biz-note">Целевая логика модели; фактические показатели предстоит подтвердить на пилоте.</p>
+<div class="biz-heading"><h2 id="income-heading">Одна инфраструктура.<br>Четыре источника дохода.</h2></div>
+<ol class="bm-income">
+<li><div><h3>Собственная сеть</h3><p>Первые 50 точек планируем открыть в Казахстане. Оператор получает выручку от продажи напитков и блюд. Его прибыль зависит от числа заказов и затрат на работу точек.</p></div></li>
+<li><div><h3>Поставки франчайзи</h3><p>Партнёры покупают у GUSTO ингредиенты, стаканы и другие расходные материалы. Чем больше порций они продают, тем чаще пополняют запасы.</p></div></li>
+<li><div><h3>Кофе и молочные ингредиенты</h3><p>Планируем поставлять кофе собственной обжарки и молочные ингредиенты кофейням, ресторанам и магазинам. Это позволит загружать производство заказами за пределами сети.</p></div></li>
+<li><div><h3>GUSTO Media</h3><p>Бренды смогут оплачивать рекламу на экранах, запуск фирменных напитков и акции к событиям.</p></div></li>
+</ol>
+<p class="biz-emphasis">Каждая новая точка расширяет рынок сбыта нашей продукции и увеличивает потенциальную аудиторию рекламной платформы.</p>
 </section>
 <section class="section biz-supply" aria-labelledby="supply-heading"><div class="wrap biz-supply-grid">
-<div class="biz-supply-copy"><h2 id="supply-heading">Единое качество. Единые стандарты.</h2><p>GUSTO формирует централизованную систему закупки, хранения и поставки ингредиентов для всей франчайзинговой сети.</p>
-<ul class="biz-checklist"><li>Единые стандарты качества продукции</li><li>Контроль поставщиков и рецептур</li><li>Централизованная логистика</li><li>Оптовые закупки ингредиентов</li><li>Формирование складских резервов</li><li>Перспектива собственного производства ингредиентов</li></ul></div>
-<div class="biz-supply-visual"><figure><img src="assets/gusto-branded-products-concept.webp" alt="Концептуальная визуализация фасованного кофе, какао и топпингов под брендом GUSTO" width="1200" height="800" loading="lazy"><figcaption>Концепция будущей брендированной продукции. Не является утверждённым дизайном упаковки.</figcaption></figure><p>Планируемое направление — фасованная продукция GUSTO для внешних продаж.</p></div>
+<div class="biz-supply-copy"><h2 id="supply-heading">Единое качество. Единые стандарты.</h2><p>По условиям франшизы GUSTO — единственный поставщик ингредиентов и расходных материалов для всей сети. Мы отвечаем за закупки, хранение и доставку до точек.</p>
+<ul class="biz-checklist"><li>Планируем запустить собственную обжарку и фасовку кофе</li><li>Проверяем качество закупаемых молочных ингредиентов, какао и топпингов</li><li>Отбираем поставщиков и контролируем соблюдение рецептур</li><li>Формируем складские запасы для регулярных поставок</li></ul></div>
+<div class="biz-supply-visual"><figure><img src="assets/gusto-branded-products-concept.webp" alt="Концептуальная визуализация фасованного кофе, какао и топпингов под брендом GUSTO" width="1200" height="800" loading="lazy"><figcaption>Концепция будущей брендированной продукции. Не является утверждённым дизайном упаковки.</figcaption></figure><p>Под брендом GUSTO планируем продавать кофе, молочные ингредиенты, какао и топпинги за пределами сети.</p></div>
 </div></section>
+
+<section class="section wrap bm-media" aria-labelledby="media-heading">
+<div><span class="bm-label">GUSTO Media</span><h2 id="media-heading">Каждый экран — дополнительная возможность для бизнеса</h2>
+<p>Планируем объединить экраны точек в единую рекламную сеть. Бренд сможет выбрать город, площадки и время показа, а затем увидеть, сколько гостей воспользовались предложением.</p>
+<img loading="lazy" src="assets/gusto-pilot.webp" alt="Концепт точки GUSTO с цифровым ассистентом в торговом центре"></div>
+<dl><dt>Экранная реклама</dt><dd>Пока аппарат свободен, на экране идёт ролик партнёра. При заказе приоритет получает меню.</dd>
+<dt>Брендированное меню</dt><dd>Бренд может запустить фирменный напиток и платить за каждую проданную промопорцию.</dd>
+<dt>Цифровой ассистент</dt><dd>Ассистент знакомит гостя с новинкой и объясняет условия акции.</dd>
+<dt>Событийный маркетинг</dt><dd>К премьере фильма или фестивалю можно предложить тематический напиток и промокод на билет.</dd>
+<dt>Аналитика</dt><dd>Сопоставляем показы, взаимодействия с экраном и покупки, чтобы оценить результат кампании.</dd></dl>
+</section>
+<section class="section biz-ecosystem" aria-labelledby="growth-heading"><div class="wrap">
+<div class="biz-heading"><h2 id="growth-heading">Мы заинтересованы в вашем росте</h2>
+<p>Чем больше порций продаёт партнёр, тем больше ингредиентов поставляет GUSTO. Сам аппарат в базовой модели планируем продавать по расчётной себестоимости.</p></div>
+<div class="biz-fees"><div class="biz-fee"><strong>$0</strong><span>Паушальный взнос</span></div><div class="biz-fee"><strong>0%</strong><span>Роялти</span></div><div class="biz-fee"><strong>$0</strong><span>Абонентская плата</span></div><div class="biz-fee"><strong>$0</strong><span>Отдельная плата за поддержку</span></div></div>
+<p class="bm-benefit">Совместные акции с брендами помогают привлекать новых гостей и дают повод вернуться. Доход от рекламы позволит GUSTO покрывать часть общих расходов и сдерживать стоимость ингредиентов, чтобы партнёры сохраняли маржу с каждой порции.</p>
+<a class="bm-link" href="franchise.html">Все условия франшизы →</a></div></section>
 <section class="section wrap biz-section" aria-labelledby="scale-heading">
 <div class="biz-heading"><h2 id="scale-heading">От одной точки к международной сети</h2></div>
 <ol class="biz-scale"><li><h3>Пилотный рынок — Казахстан</h3><p>Проверка оборудования, потребительского спроса, экономики и операционных процессов.</p></li><li><h3>Франчайзинговое расширение</h3><p>Подключение независимых предпринимателей к единой инфраструктуре GUSTO.</p></li><li><h3>Международное масштабирование</h3><p>Планируемый выход на рынки России, других стран ЕАЭС и международные рынки после проверки бизнес-модели.</p></li></ol>
