@@ -33,6 +33,7 @@ const files = [
   "assets/GUSTO-Pilot.pdf",
   "assets/team/sergei-galimulin.webp",
   "assets/team/oleg-kistin.webp",
+  "assets/team/guseyn-alizade.webp",
   "assets/team/alexey-yasyuchenya.webp",
   "assets/team/mikhail-tatarinov.webp",
   "assets/team/pavel-sifulin.webp",
